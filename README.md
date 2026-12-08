@@ -17,7 +17,7 @@ Add `archastro` to `mix.exs`:
 
 ```elixir
 def deps do
-  [{:archastro, "~> 0.6"}]
+  [{:archastro, "~> 0.7"}]
 end
 ```
 
